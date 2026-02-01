@@ -1,253 +1,534 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Home </title>
-      <link rel="stylesheet" href="/src/output.css"/>
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    </head>
-    <body>
-      <header class="">
-        <!-- Top header -->
-        <h2 class=" fixed top-0 left-0 w-full bg-black text-white py-4 text-center z-40 text-sm sm:text-base md:text-lg">
-          Sign up and get 20% off for all new arrivals collections
-        </h2>
-        <main class="fixed top-14 left-0 w-full bg-white shadow z-50">
-          <div class="container mx-auto flex items-center justify-between py-4 px-4 md:px-0">
-            <!-- Hamburger mobile/tablet -->
-            <div class="md:hidden">
-              <button id="hamburger" class="focus:outline-none">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website monito</title>
+    <link rel="stylesheet" href="/src/output.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    
+    <header class="fixed top-0 w-full bg-[#FCEED5] shadow z-50">
+        <div class="container mx-auto flex items-center justify-between py-4 px-4">
+            <!-- GAUCHE : hamburger -->
+            <div class="flex-1 md:hidden flex justify-start">
+            <button id="hamburger" class="focus:outline-none">
                 <i class="fa-solid fa-bars text-2xl"></i>
-              </button>
+            </button>
             </div>
-            <!-- Menu principal desktop -->
-            <nav class="hidden md:flex gap-6">
-              <ul class="flex items-center gap-6">
-                <li><a href="#" class="hover:text-gray-700">Men</a></li>
-                <li><a href="#" class="hover:text-gray-700">Women</a></li>
-                <li><a href="#" class="hover:text-gray-700">Kids</a></li>
-                <li><a href="#" class="hover:text-gray-700">Collection</a></li>
-              </ul>
-            </nav>
-            <!-- Logo -->
-            <div class="flex-1 flex justify-center md:justify-center">
-              <img src="src/assets/images/variants=dark.png" alt="logo" class="h-10">
-            </div>
-            <!-- Menu secondaire desktop -->
-            <nav class="hidden md:flex gap-4">
-              <ul class="flex items-center gap-4">
-                <li><a href="#" class="hover:text-gray-700">Shop</a></li>
-                <li><a href="#" class="hover:text-gray-700">About Us</a></li>
-                <li><i class="fa-regular fa-user"></i> <a href="#" class="hover:text-gray-700">Account</a></li>
-                <li><a href="#" class="hover:text-gray-700">Cat(0)</a></li>
-                <li><i class="fa-solid fa-magnifying-glass"></i></li>
-              </ul>
-            </nav>
-            <!-- Icônes mobile/tablet -->
-            <div class="flex items-center gap-4 md:hidden">
-              <i class="fa-solid fa-magnifying-glass text-lg"></i>
-              <i class="fa-solid fa-bag-shopping text-lg"></i>
-              
-            </div>
-          </div>
-          <!-- Menu mobile déroulant -->
-          <div id="mobileMenu" class="hidden md:hidden bg-white shadow-md">
-            <ul class="flex flex-col p-4 space-y-2">
-              <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Men</a></li>
-              <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Women</a></li>
-              <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Kids</a></li>
-              <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Collection</a></li>
-              <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Shop</a></li>
-              <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">About Us</a></li>
-              <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Account</a></li>
-              <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Cat(0)</a></li>
-              <li class="hidden md:block"><a href="#">FAQ</a></li>
-              <li class="hidden md:block"><a href="#">Contact Us</a></li>
 
+            <!-- LOGO -->
+            <div class="flex justify-center lg:justify-start">
+            <img src="src/assets/images/Group.png" alt="Logo" class="h-8">
+            </div>
+
+            <!-- MOBILE RIGHT -->
+            <div class="flex-1 md:hidden flex justify-end">
+            <i class="fa-solid fa-magnifying-glass text-lg"></i>
+            </div>
+
+            <!-- DESKTOP MENU -->
+            <nav class="hidden md:flex flex-1 justify-center">
+            <ul class="flex gap-6">
+                <li><a class="text-blue-800" href="index.html">Home</a></li>
+                <li><a class="text-blue-800" href="categori.html">Category</a></li>
+                <li><a class="text-blue-800" href="#">About</a></li>
+                <li><a class="text-blue-800" href="#">Contact</a></li>
             </ul>
-          </div>
-        </main>
-      </header>
-      <!-- hero -->
-      <div class="container mx-auto px-6 py-16 lg:py-24 ">
-          <section class=" relative w-full">
-            <!-- image -->
-            <img src="src/assets/images/jordan-essentials-chicago-mens-jacket-N0ch5l.png" class="w-full h-105 object-cover  rounded-3xl" alt="">
-            <div class="absolute inset-0 bg-black/40 rounded-3xl"></div>
-            <!-- texte -->
-            <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-6">
-              <p class="text-sm tracking-widest mb-4">________  we bring new fashion to the world ________</p>
-              <h1 class="text-3xl md:text-5xl font-bold max-w-3xl leading-tight mb-6"> DISCOVER THE LATEST FASHION TRENDS HERE</h1>
-              <p class="text-base max-w-xl text-gray-200 mb-8">Discover a world of fashion with our meticulously curated outfits.Shop now to update your wardrobe with chic and stylish outfits.</p>
-              <button onclick="window.location.href='product.html'" class="bg-white text-black px-6 py-3 rounded-full flex items-center gap-2 hover:bg-black hover:text-white transition">
-                Start shopping
-                <i class="fa-solid fa-square-arrow-up-right"></i>
-              </button>
+            </nav>
+
+            <!-- DESKTOP RIGHT -->
+            <div class="hidden md:flex flex-1 justify-end items-center gap-4">
+            <div class="relative">
+                <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                <input
+                type="text"
+                placeholder="Search something here!"
+                class=" bg-white pl-10 pr-4 py-2 rounded-full"
+                >
             </div>
-          </section>
-      </div>
-      
-      <section class="max-w-7xl container mx-auto ">
-        <!-- title -->
-        <h1 class="text-2xl sm:text-3xl font-bold text-center mb-8">
-          Discover the latest trends in summer fashion.
-          Shop now and refresh your wardrobe with our stylish summer shirts
-        </h1>
-        <!-- menu -->
-        <nav class="flex justify-center mt-8">
-          <ul class="flex flex-wrap gap-4">
-            <li><a class="px-5 py-2 rounded-full bg-black text-white text-sm" href="#">All 132</a></li>
-            <li><a class="px-5 py-2 rounded-full hover:bg-black hover:text-white border text-sm" href="#">Accessories 13</a></li>
-            <li><a class="px-5 py-2 rounded-full hover:bg-black hover:text-white border text-sm" href="#">Featured 67</a></li>
-            <li><a class="px-5 py-2 rounded-full hover:bg-black hover:text-white border text-sm" href="#">Unisex 52</a></li>
-          </ul>
-        </nav>
-        <!-- product grid 1-->
-        <div class="grid grid-cols-1 sm:grid-cols-2 items-center justify-center lg:grid-cols-3 gap-8 mt-12 ">
-          <!-- card -->
-          <div class=" rounded-3xl p-6 relative overflow-hidden">
-            <button class="absolute m-4 uppercase text-xs bg-white px-3 py-1 rounded-full shadow">Get off 20%</button>
-            <img class=" w-full rounded-3xl  object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
-            <h3 class="mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
-            <span class="text-gray-500">$99</span>
-          </div>
-          <!-- card -->
-          <div class=" rounded-3xl p-6 relative overflow-hidden">
-            <button class="absolute m-4 uppercase text-xs bg-white px-3 py-1 rounded-full shadow">Get off 20%</button>
-            <img class=" w-full rounded-3xl  object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
-            <h3 class="mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
-            <span class="text-gray-500">$99</span>
-          </div>
-          
-          <!-- card -->
-          <div class=" rounded-3xl p-6 relative overflow-hidden">
-            <img class=" w-full rounded-3xl  object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
-            <h3 class="mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
-            <span class="text-gray-500">$99</span>
-          </div> 
+            <button class="px-4 py-2 bg-blue-900 text-white rounded-full">
+                Join the community
+            </button>
+            <img src="src/assets/images/VND.png" alt="VND" class="h-6">
+            </div>
         </div>
-        <!--product grid 2  -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8  ">
-          <!-- card -->
-          <div class=" rounded-3xl p-6 relative overflow-hidden">
-            <img class=" w-full rounded-3xl  object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
-            <h3 class="mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
-            <span class="text-gray-500">$99</span>
-          </div> 
-          <!-- card -->
-          <div class="relative rounded-3xl p-6 overflow-hidden">
-            <button class="absolute m-4 uppercase text-xs bg-white px-3 py-1 rounded-full shadow">Get off 20%</button>
-            <img  class="w-full rounded-3xl  object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
-            <div class="absolute bottom-30 left-6 right-6 flex gap-2" >
-              <button class="flex-1 bg-white text-black p-2 m-2 rounded-full text-sm font-medium hover:bg-black  hover:text-white transition  "> <i class="fa-solid fa-bag-shopping"></i> ADD TO CART</button>
-              <button class="flex-1  text-white p-2 m-2 border rounded-full text-sm font-medium  hover:bg-black transition ">BUY NOW</button>
-            </div>
-            <h3 class="mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
-            <span class="text-gray-500">$99</span>
-
-          </div>
-          <!-- card -->
-          <div class=" rounded-3xl p-6 relative overflow-hidden">
-            <img class=" w-full rounded-3xl  object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
-            <h3 class="mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
-            <span class="text-gray-500">$99</span>
-          </div> 
+        <!-- MENU MOBILE -->
+        <div id="mobileMenu" class="hidden md:hidden bg-[#FCEED5] shadow-md">
+            <ul class="flex flex-col p-4 space-y-2">
+            <li><a href="index.html" class="text-blue-800 block py-2 px-4">Home</a></li>
+            <li><a href="categori.html" class="text-blue-800 block py-2 px-4">Category</a></li>
+            <li><a href="#" class="text-blue-800 block py-2 px-4">About</a></li>
+            <li><a href="#" class="text-blue-800 block py-2 px-4">Contact</a></li>
+            </ul>
         </div>
-        <!-- section collection -->
-      </section>
+    </header>
+    <main class="pt-24 bg-[#FCEED5]">
 
-        <!-- Bouton View More centré -->
-        <div class="flex justify-center mb-8">
-          <button class="px-5 py-2 rounded-full hover:bg-black hover:text-white border border-black text-sm transition-colors duration-300">
-            View More
-          </button>
-        </div>
-        <!-- section collection -->
-        <section class="container mx-auto px-4 sm:px-6 mt-20">
-          <h1 class="text-3xl font-bold text-center mt-15">OUR COLLECTION</h1>
+        <!-- HERO SECTION -->
+        <section class="container mx-auto py-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
 
-          <div class=" mt-4 pb-15 grid grid-cols-1 lg:grid-cols-2 gap-6">
-            <div class="relative rounded-3xl overflow-hidden">
-              <img class="w-full .h-[300px] sm:.h-[400px] object-contain" src="src/assets/images/tech-mens-fleece-shacket-W5pmdx.png" />
-              <button class="absolute bottom-4 left-4 bg-white px-4 py-2 rounded-full text-sm">
-                  LEARN MORE
-              </button>
+                <!-- TEXTE -->
+                <div>
+                    <h1 class="text-4xl md:text-5xl leading-tight text-blue-800">
+                    One More Friend <br> Thousands More Fun!
+                    </h1>
+
+                    <p class="mt-4 text-lg md:text-xl text-gray-700 leading-relaxed">
+                    Having a pet means you have more joy, a new friend, a happy person who will
+                    always be with you to have fun. We have 200+ different pets that can meet
+                    your needs!
+                    </p>
+
+                    <div class="flex gap-4 mt-6">
+                    <button class="flex items-center gap-2 rounded-full border border-blue-800 text-blue-800 px-6 py-3">
+                        View Intro
+                        <i class="fa-solid fa-circle-play"></i>
+                    </button>
+
+                    <button class="rounded-full bg-blue-800 text-white px-6 py-3">
+                        Explore now
+                    </button>
+                    </div>
+                </div>
+
+                <!-- IMAGE -->
+                <div class="flex justify-center">
+                    <img
+                    src="src/assets/images/good-humored-woman-holds-dog-laughing-pink-background-emotional-sort-haired-girl-grey-hoodie-poses-with-corgi-isolated 1.png"
+                    alt="Woman holding dog"
+                    class="max-w-full"
+                    >
+                </div>
             </div>
-
-            <div class="relative rounded-3xl overflow-hidden">
-              <img class="w-full .h-[300px] sm:.h-[400px] object-cover" src="src/assets/images/abraham-george-wwVtHt5Px18-unsplash.png" />
-              <div class="absolute inset-0 flex flex-col items-center justify-center text-white text-center">
-                <h2 class="text-3xl sm:text-5xl font-bold">CLASSIC MEN</h2>
-                <p class="text-sm sm:text-lg">We're changing the way things get made</p>
-              </div>
-            </div>
-          </div>
         </section>
-      <footer class="bg-black text-white   ">
-          <div class=" container px-2 m-auto grid grid-cols-1 lg:grid-cols-2">
-            <!-- partie1 de la grille --> 
-            <div class="max-w-md">
-              <img  class="p-8" src="src/assets/images/BALLAMAS.png" alt="" >
-              <h4 class="text-gray-400 ml-8 text-sm mb-6 leading-relaxed">Subscribe to our newsletter for upcoming products and best discount for all items</h4>
-              <div class="flex gap-2 ml-4">
-                  <input class="flex-1 bg-transparent border border-gray-600 rounded-full px-6 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-white transition" type="email" placeholder="Your email">
-                  <button type="submit" class="bg-white text-black px-6 py-3 rounded-full font-semibold hover:bg-gray-200 transition">Subscribe</button>
-              </div>
+    </main>
+
+
+
+    <!-- categorie -->
+    <section class="bg-blue-50 rounded-b-2xl py-6">
+        <div class="container m-auto ">
+            <span class="px-4">what's new?</span>
+            <div class="flex  items-center justify-between">
+                <h2 class=" px-4 text-blue-800 text-xl sm:text-2xl md:text-3xl leading-snug tracking-normal">Take A Look At Some Of Our Pets</h2>
+                <button class=" hidden  lg:inline-block rounded-full border text-blue-800 border-blue-800  px-6 py-3">View more
+                        <i class="fa-solid fa-chevron-right"></i>
+                </button>
             </div>
-            <!-- partie2 de la grille -->
-            <div class="grid grid-cols-3 gap-8 p-8">
-              <div>
-                <!--section produit-->
-                <h3 class="text-lg font-semibold mb-4">Produit</h3>
-                <ul class="space-y-3 text-gray-400">
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Jacket</a></li>
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">T-shirt</a></li>
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Jacket</a></li>
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Shoes</a></li>
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Sunglasses</a></li>
-                </ul>
-              </div>
-              <div>
-                <!--section categories-->
-                <h3 class="text-lg font-semibold mb-4">Categories</h3>
-                <ul class="space-y-3 text-gray-400">
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Men</a></li>
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Women</a></li>
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Kids</a></li>
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Gift</a></li>
-                   <li><a href="#" class="hover:text-white transition cursor-pointer">New arrival</a></li>
-                </ul>
-              </div>
-              <div>
-                <!--section produit-->
-                <h3 class="text-lg font-semibold mb-4">Our Social Media</h3>
-                <ul class="space-y-3 text-gray-400">
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Instagram</a></li>
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Facebook</a></li>
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">Youtube</a></li>
-                  <li><a href="#" class="hover:text-white transition cursor-pointer">X</a></li>
-                </ul>
-              </div> 
-            </div>
-          </div>
-       
-        <!-- copyright -->
-        <div class="mt-12 pt-6 text-center border-t border-gray-800">
-          <p class="text-gray-500 text-xs"> © BALLAMAS 2024 by waris</p>
+            <!-- card -->
+            <div>
+                <!-- card1 -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+                    <div class="ml-4 rounded-2xl p-4 bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/one.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900" >MO231-Pamenarian White</h4> 
+                        <p class="text-xs text-gray-500">Genre:Male .  Age:2 months</p> 
+                        <span class="block mt-2 font-bold text-sm">6900.000 VND</span>  
+                    </div>
+                    <div class="ml-4 rounded-2xl p-4 bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/two.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">MO502-Poodle Tiny Yellow</h4>
+                        <p class="text-xs text-gray-500" >Genre:Female . Age:02 months</p>
+                        <span class="block mt-2 font-bold text-sm">3.900.000 VND</span>
+                    </div>
+                    <div class="ml-4 rounded-2xl p-4 bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/three.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">MO102-Poodle Tiny Sepia</h4>
+                        <p class="text-xs text-gray-500" >Genre:Male . Age:02 months</p>
+                        <span class="block mt-2 font-bold text-sm">4.000.000 VND</span>
+                    </div>
+
+                    <div class="ml-4 rounded-2xl p-4 bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/five.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">MO231 - Pomeranian White</h4>
+                        <p class="text-xs text-gray-500" >Genre:Male . Age:02 months</p>
+                        <span class="block mt-2 font-bold text-sm">8.900.000 VND</span>
+                    </div>
+                </div>
+                <!-- card2 -->
+                  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+                    <div class="ml-4 rounded-2xl p-4 bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/ones.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900" >MO231 - Pembroke Corgi Cream</h4> 
+                        <p class="text-xs text-gray-500">Genre:Male .  Age:2 months</p> 
+                        <span class="block mt-2 font-bold text-sm">7.900.000 VND</span>  
+                    </div>
+                    <div class="ml-4 rounded-2xl p-4 bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/two.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">MO502 - Pembroke Corgi Tricolo</h4>
+                        <p class="text-xs text-gray-500" >Genre:Female . Age:02 months</p>
+                        <span class="block mt-2 font-bold text-sm">9.000.000 VND</span>
+                    </div>
+                    <div class="ml-4 rounded-2xl p-4 bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/twos.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">MO231 - Pomeranian White</h4>
+                        <p class="text-xs text-gray-500" >Genre:Female . Age:02 months</p>
+                        <span class="block mt-2 font-bold text-sm">4.000.000 VND</span>
+                    </div>
+
+                    <div class="ml-4 rounded-2xl p-4 bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/threes.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">MO231 - Pembroke Corgi Cream</h4>
+                        <p class="text-xs text-gray-500" >Genre:Male . Age:02 months</p>
+                        <span class="block mt-2 font-bold text-sm">8.900.000 VND</span>
+                    </div>
+                </div>
+                <div class=" mt-6 px-4 block md:hidden">
+                    <button
+                        class="w-full rounded-full border border-blue-800 text-blue-800 px-6 py-3 flex items-center justify-center gap-2"
+                    >
+                        View more
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+
+               
+
+            </div> 
         </div>
-      </footer>
-      <!-- Script pour le menu mobile -->
-      <script>
-        const hamburger = document.getElementById('hamburger');
-        const mobileMenu = document.getElementById('mobileMenu');
+        
+        <!-- section hero -->
+        <div class="container mx-auto mt-8">
+            <div class="relative grid grid-cols-1 lg:grid-cols-2 rounded-3xl overflow-hidden">
+                <!-- left+image de fond bleu  -->
+                <div class="hero-blue bg-blue-900 flex items-end justify-center p-8">
+                    <img src="src/assets/images/horizontal-shot-adult-girl-jeans-overalls-kissing-cute-puppy-while-raising-it-air-young-girl-being-love-with-her-dog-clothed-trendy-jumper-display-affection 3.png" alt=""
+                    class=".max-h-[420px] object-contain z-10"
+                    >
+                </div>
+                <!-- right+font beige -->
+                <div class="bg-[#FFF1D6] p-12 flex flex-col justify-center">
+                    <h1 class="text-4xl md:text-5xl font-bold text-blue-900 leading-tight">
+                        One More Friend <br>
+                        Thousands More Fun!
+                    </h1>
+                    <p class="mt-4 text-gray-700 text-lg leading-relaxed">
+                        Having a pet means you have more joy, a new friend, a happy person
+                        who will always be with you to have fun. We have 200+ different pets
+                        that can meet your needs!
+                    </p>
+                    <div class="flex gap-4 mt-6">
+                        <button
+                            class="flex items-center gap-2 rounded-full border border-blue-900 text-blue-900 px-6 py-3 font-medium">
+                            View Intro
+                            <i class="fa-solid fa-circle-play"></i>
+                        </button>
 
-        hamburger.addEventListener('click', () => {
-          mobileMenu.classList.toggle('hidden');
-        });
-      </script>
+                        <button
+                            class="rounded-full bg-blue-900 text-white px-6 py-3 font-medium">
+                            Explore Now
+                        </button>
+                    </div>   
+                </div>    
+
+            </div>
+        </div>
+        <section>
+            <div class="container mx-auto mt-8">
+                <span class="px-4">Hard to choose right products for yor pets</span>
+                <div class="flex  items-center justify-between">
+                    <h2 class=" px-4 text-blue-800 text-xl sm:text-2xl md:text-3xl leading-snug tracking-normal">Our Products</h2>
+                    <button class="rounded-full border text-blue-800 border-blue-800  px-6 py-3">View more
+                            <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+                <!-- card produit1 -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class=" rounded-3xl p-4 flex flex-col bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/pict0.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">Reflex Plus Adult Cat Food<br>Salmon</h4>
+                        <P class="text-xs text-gray-500">Product:Dog Food . Size: 385gm</p>
+                        <span class="block mt-2 font-bold text-sm">140.000 VND</span>
+                        <button class="mt-4 font-bold text-xs py-2 rounded-full bg-[#FCEED5]">
+                            <span> <i class="fa-solid fa-gift text-red-400 "></i>.Free Toy & Free Shaker</span>
+                        </button>
+                    </div>
+                    <div class=" rounded-3xl p-4 flex flex-col bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/pict1.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">Reflex Plus Adult Cat Food<br>Salmon</h4>
+                        <P class="text-xs text-gray-500">Product:Cat Food . Size:1,5kg</p>
+                        <span class="block mt-2 font-bold text-sm">165.000 VND</span>
+                        <button class="mt-4 font-bold text-xs py-2 rounded-full bg-[#FCEED5]">
+                            <span class=""> <i class="fa-solid fa-gift text-red-500 "></i>.Free Toy & Free Shaker</span>
+                        </button>
+                    </div>
+                    <div class=" rounded-3xl p-4 flex flex-col bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/pict2.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">Cat scratching ball toy kitten,br> sisal rope ball</h4>
+                        <P class="text-xs text-gray-500">Product:Toy</p>
+                        <span class="block mt-2 font-bold text-sm">110.000 VND</span>
+                        <button class=" font-bold mt-4 text-xs py-2 rounded-full bg-[#FCEED5]">
+                            <span> <i class="fa-solid fa-gift text-red-500 "></i>.Free Cat Food</span>
+                        </button>
+                    </div>
+                    <div class=" rounded-3xl p-4 flex flex-col bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/pict3.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">Cute Pet Warm Nest</h4>
+                        <P class="text-xs text-gray-500">Product:Toy</p>
+                        <span class="block mt-2 font-bold text-sm">410.000 VND</span>
+                        <button class="mt-4 font-bold text-xs py-2 rounded-full bg-[#FCEED5]">
+                            <span> <i class="fa-solid fa-gift text-red-500"></i>.Free Cat Food</span>
+                        </button>
+                    </div>
+                </div>
+                <!-- cardproduct2 -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-4">
+                    <div class=" rounded-3xl p-4 flex flex-col bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/image 2.png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">NaturVet Dogs - Omega-Gold Plus Salmon Oil</h4>
+                        <P class="text-xs text-gray-500">Product:Dog Food . Size:385gm</p>
+                        <span class="block mt-2 font-bold text-sm">350.000 VND</span>
+                        <button class="mt-4 font-bold text-xs py-2 rounded-full bg-[#FCEED5]">
+                            <span> <i class="fa-solid fa-gift text-red-500"></i>.Free Toy & Free Shaker</span>
+                        </button>                       
+                    </div>
+                    <div class=" rounded-3xl p-4 flex flex-col bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/image 2 (1).png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">Costumes Fashion Pet Clother <br> Cowboy Rider</h4>
+                        <P class="text-xs text-gray-500">Product:Costume . Size:1,5kg</p>
+                        <span class="block mt-2 font-bold text-sm">500.000 VND</span>
+                        <button class="mt-4 font-bold text-xs py-2 rounded-full bg-[#FCEED5]">
+                            <span> <i class="fa-solid fa-gift text-red-500"></i>.Free Toy & Free Shaker</span>
+                        </button>         
+                    </div>
+                    <div class=" rounded-3xl p-4 flex flex-col bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/image 2 (2).png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">CostumesChicken Drumsti ck <br> Headband </h4>
+                        <P class="text-xs text-gray-500">Product:Costume</p>
+                        <span class="block mt-2 font-bold text-sm">400.000 VND</span>
+                        <button class="mt-4 font-bold text-xs py-2 rounded-full bg-[#FCEED5]">
+                        <span> <i class="fa-solid fa-gift text-red-500"></i>.Free Cat Food</span>
+                        </button>
+                    </div>
+                    <div class=" rounded-3xl p-4 flex flex-col bg-white overflow-hidden">
+                        <div class="rounded-2xl">
+                            <img src="src/assets/images/image 2 (3).png" alt="" class="w-full object-contain rounded-xl">
+                        </div>
+                        <h4 class="mt-4 font-semibold text-sm text-gray-900">Plush Pet Toy </h4>
+                        <P class="text-xs text-gray-500">Product:Toy</p>
+                        <span class="block mt-2 font-bold text-sm">250.000 VND</span>
+                        <button class="mt-4 font-bold text-xs py-2 rounded-full bg-[#FCEED5]">
+                            <span> <i class="fa-solid fa-gift text-red-500"></i>.Free Food &  Shaker</span>
+                        </button>
+                   </div>
+                </div>
+            </div>
+            
+        </section>
+        <!-- section sellers -->
+        <section class="container mx-auto mt-4">
+            <div class=" hidden lg:flex  items-center justify-between">
+                <h2 class=" px-4 text-blue-800 text-xl sm:text-2xl md:text-3xl leading-snug tracking-normal">Proud to be of Pet Sellers</h2>
+                <button class="rounded-full border text-blue-800 border-blue-800  px-6 py-3">View all our sellers
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+            <!-- LOGOS – Desktop only -->
+            <div class="hidden lg:flex items-center justify-between  mt-12 px-4">
+            <img src="src/assets/images/image 4.png" alt="Sheba" class=" object-contain">
+            <img src="src/assets/images/image 6.png" alt="Whiskas" class=" object-contain">
+            <img src="src/assets/images/image 7.png" alt="Bakers" class=" object-contain">
+            <img src="src/assets/images/image 8.png" alt="Felix" class=" object-contain">
+            <img src="src/assets/images/image 9.png" alt="Good Boy" class="object-contain">
+            <img src="src/assets/images/image10" alt="Butchers" class=" object-contain">
+            <img src="src/assets/images/image 11.png" alt="Pedigree" class=" object-contain">
+            </div>  
+        </section>
+        <!-- hero2 -->
+        <div class="container mx-auto mt-10">
+            <div class="relative grid grid-cols-1 lg:grid-cols-2 rounded-3xl overflow-hidden">
+                <!-- right+font beige -->
+                <div class="bg-[#FCEED5] p-12 flex flex-col justify-center">
+                    <div class="flex gap-2 ">
+                       <h1 class="text-4xl md:text-5xl font-bold text-blue-900 leading-tight"> Adoption</h1>
+                       <div> <img src="src/assets/images/Vector.png" alt="" class=" object-contain"> </div>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl text-blue-900  leading-snug tracking-normal">We Need Help.So Do They</h2>	
+                    <p class="mt-4 text-gray-700 text-lg leading-relaxed">Adopt a pet and give it a home,<br>it will be love you back unconditionally.</p>
+                    <div class="flex gap-4 mt-6">
+                        <button
+                        class="rounded-full bg-blue-900 text-white px-6 py-3 font-medium">
+                        Explore Now
+                        </button>
+                        <button
+                            class="flex items-center gap-2 rounded-full border border-blue-900 text-blue-900 px-6 py-3 font-medium">
+                            View Intro
+                            <i class="fa-solid fa-circle-play"></i>
+                        </button>
+                    </div>   
+                </div>   
+                <!-- left+image de fond  -->
+                <div class="hero-blue bg-[#FFB775] flex items-end justify-center p-8">
+                    <img src="src/assets/images/pngegg (4) 1.png" alt=""
+                        class=".max-h-[420px] object-contain z-10"
+                    >
+                </div> 
+            </div>
+        </div>  
+        <!-- section knowledge -->
+        <section>
+            <div class="container mx-auto mt-4">
+                <span class="px-4">You already Know</span>
+                <div class="flex  items-center justify-between">
+                    <h2 class=" px-4 text-blue-800 text-xl sm:text-2xl md:text-3xl leading-snug tracking-normal">Useful Pet Knowledge </h2>
+                    <button class="rounded-full border text-blue-800 border-blue-800  px-6 py-3">View more
+                            <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-6">
+                    <div class=" bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition">
+                        <div class="h-56 overflow-hidden rounded-t-3xl">
+                            <img src="src/assets/images/image 3.png" alt="" class="w-full h-full object-cover">
+                        </div>
+                        <span class="inline-block text-xs font-medium text-white bg-blue-500 px-3 py-1 rounded-full">
+                            Pet knowledge
+                        </span>
+                         <h3 class="mt-4 text-lg font-semibold text-gray-900 leading-snug">
+                            What is a Pomeranian? How to Identify Pomeranian Dogs
+                        </h3>
+                        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+                            The Pomeranian, also known as the Pomeranian (Pom dog), is always in the
+                            top of the cutest pets. Not only that, the small, lovely, smart, friendly,
+                            and skillful circus dog breed.
+                        </p>
+                    </div>
+                    <div class=" bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition">
+                        <div class="h-56 overflow-hidden rounded-t-3xl">
+                            <img src="src/assets/images/image 3.png" alt="" class="w-full h-full object-cover">
+                        </div>
+                        <span class="inline-block text-xs font-medium text-white bg-blue-500 px-3 py-1 rounded-full">
+                            Pet knowledge
+                        </span>
+                        <h3 class="mt-4 text-lg font-semibold text-gray-900 leading-snug">Dog Diet You Need To Know</h3>
+                        <p class="mx-2 mt-2 text-sm text-gray-600 leading-relaxed">
+                            Dividing a dog's diet may seem simple at first, but there are some rules you should know so that your dog can easily absorb the nutrients in the diet. For those who are just starting to raise dogs, especially newborn puppies with relatively weak resistance.                         
+                        </p>      
+                        
+                    </div>
+                    <div class=" bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition">
+                        <div class="h-56 overflow-hidden rounded-t-3xl">
+                            <img src="src/assets/images/image 3 (2).png" alt="" class="w-full h-full object-cover">
+                        </div>
+                        <span class="inline-block text-xs font-medium text-white bg-blue-500 px-3 py-1 rounded-full">
+                            Pet knowledge
+                        </span>
+                        <h3 class="mt-4 text-lg font-semibold text-gray-900 leading-snug">Why Dog Bite and Destroy Furniture and How to Prevent It Effectively</h3>
+                        <p class="mt-2 text-sm text-gray-600 leading-relaxed">Dog bites are common during development. However, no one wants to see their furniture or important items being bitten by a dog.</p>
+                    </div>
+                </div>
+            </div>
+        </section>   
+    </section>
+    <footer class="bg-[#FCEED5] py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <!-- NEWSLETTER -->
+            <div class="bg-blue-950 rounded-3xl p-3 md:p-5">
+                <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                    <!-- Texte -->
+                    <h2 class="text-white text-xl md:text-2xl font-semibold leading-snug">
+                    Register Now So You Don't Miss <br>
+                    Our Programs
+                    </h2>
+                    <!-- Champ email + bouton -->
+                    <div class="flex  lg:w-auto bg-white rounded-2xl p-2">
+                        <input
+                            type="email"
+                            placeholder="Enter your Email"
+                            class="px-5 py-4 text-sm outline-none rounded-xl"
+                        >
+                        <button
+                            class="bg-blue-900 text-white px-6 py-3 rounded-xl font-medium whitespace-nowrap hover:bg-blue-800 transition">
+                            Subscribe Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- FOOTER NAVIGATION -->
+            <div class="flex flex-col lg:flex-row justify-between items-center gap-6 mt-10">
+                <!-- Links -->
+                <ul class="flex gap-6 text-gray-700 font-medium">
+                    <li><a href="index.html" class="hover:text-blue-900 transition">Home</a></li>
+                    <li><a href="categori.html" class="hover:text-blue-900 transition">Category</a></li>
+                    <li><a href="#" class="hover:text-blue-900 transition">About</a></li>
+                    <li><a href="#" class="hover:text-blue-900 transition">Contact</a></li>
+                </ul>
+                <!-- Social icons -->
+                <div class="flex gap-5 text-gray-700 text-xl">
+                    <a href="#" class="hover:text-blue-900 transition">
+                    <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="#" class="hover:text-blue-900 transition">
+                    <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="#" class="hover:text-blue-900 transition">
+                    <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="hover:text-blue-900 transition">
+                    <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Divider -->
+            <hr class="my-8 border-gray-300">
+            <!-- FOOTER BOTTOM -->
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6 text-sm text-gray-600">
+                <!-- Copyright -->
+                <p>
+                    © 2022 Monito. All rights reserved.
+                </p>
+                <!-- Logo -->
+                <div>
+                    <img src="src/assets/images/Group.png" alt="Monito Logo" class="h-8">
+                </div>
+                <!-- Legal links -->
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-blue-900 transition">Terms of Service</a>
+                    <a href="#" class="hover:text-blue-900 transition">Privacy Policy</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+   <script type="module" src="main.js"></script> 
+   
+    
+
 
       
-      
-    </body>
+  
+</body>
 </html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>produit details</title>
+    <link rel="stylesheet" href="/src/output.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <header class="fixed top-0 w-full h-20 bg-white shadow z-50">
+        <div class="container mx-auto flex items-center justify-between h-full px-4">
+            <!-- GAUCHE : hamburger (mobile) -->
+            <div class="md:hidden flex items-center">
+                <button id="hamburger" class="focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+
+            <!-- CENTRE : logo -->
+            <div class="flex-1 flex justify-center md:justify-start">
+                <img src="src/assets/images/Group.png" alt="Logo" class="h-8">
+            </div>
+
+            <!-- DROITE : search (mobile) -->
+            <div class="md:hidden flex items-center">
+                <i class="fa-solid fa-magnifying-glass text-lg"></i>
+            </div>
+
+            <!-- MENU DESKTOP -->
+            <nav class="hidden md:flex flex-1 justify-center">
+                <ul class="flex gap-6">
+                    <li><a class="text-blue-800 hover:text-blue-900 transition" href="index.html">Home</a></li>
+                    <li><a class="text-blue-800 hover:text-blue-900 transition" href="categori.html">Category</a></li>
+                    <li><a class="text-blue-800 hover:text-blue-900 transition" href="#">About</a></li>
+                    <li><a class="text-blue-800 hover:text-blue-900 transition" href="#">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- DROITE DESKTOP -->
+            <div class="hidden md:flex flex-1 justify-end items-center gap-4">
+                <div class="relative w-full max-w-xs">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                    <input type="text" placeholder="Search something here!"
+                        class="pl-10 pr-4 py-2 rounded-full w-full"/>
+                </div>
+                <button class="px-4 py-2 bg-blue-900 text-white rounded-full whitespace-nowrap">
+                    Join the community
+                </button>
+                <img src="src/assets/images/VND.png" alt="VND" class="h-6">
+            </div>
+        </div>
+
+        <!-- MENU MOBILE DÉROULANT -->
+        <div id="mobileMenu" class="hidden md:hidden bg-[#FCEED5] shadow-md">
+            <ul class="flex flex-col p-4 space-y-2">
+                <li><a href="index.html" class="text-blue-800 block py-2 px-4">Home</a></li>
+                <li><a href="categori.html" class="text-blue-800 block py-2 px-4">Category</a></li>
+                <li><a href="#" class="text-blue-800 block py-2 px-4">About</a></li>
+                <li><a href="#" class="text-blue-800 block py-2 px-4">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <main class="pt-20 md:pt-24">
+        <section class="container mx-auto mt-10 px-4">
+            <div class="bg-white rounded-lg shadow-sm flex flex-col lg:flex-row gap-6 items-center lg:items-stretch">
+                <!-- IMAGE PRINCIPALE -->
+                <div class="w-full lg:w-1/2 mx-auto">
+                    <div class="relative">
+                        <img id="mainImage"
+                            src="src/assets/images/image 2 (4).png"
+                            class="w-full h-64 sm:h-80 md:h-96 object-cover rounded-lg"/>
+
+                        <!-- Flèches navigation -->
+                        <button onclick="prevImage()"
+                                class="absolute top-1/2 left-3 -translate-y-1/2 bg-black/50 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-black transition">
+                            ❮
+                        </button>
+                        <button onclick="nextImage()"
+                                class="absolute top-1/2 right-3 -translate-y-1/2 bg-black/50 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-black transition">
+                            ❯
+                        </button>
+                    </div>
+
+                    <!-- Miniatures -->
+                    <div class="grid grid-cols-3 sm:grid-cols-6 gap-3 mt-4">
+                        <img class="thumb rounded-lg cursor-pointer border-2 border-transparent" src="src/assets/images/image 2 (4).png" onclick="setImage(0)">
+                        <img class="thumb rounded-lg cursor-pointer border-2 border-transparent" src="src/assets/images/image 3 (3).png" onclick="setImage(1)">
+                        <img class="thumb rounded-lg cursor-pointer border-2 border-transparent" src="src/assets/images/image 5.png" onclick="setImage(2)">
+                        <img class="thumb rounded-lg cursor-pointer border-2 border-transparent" src="src/assets/images/image 6 (2).png" onclick="setImage(3)">
+                        <img class="thumb rounded-lg cursor-pointer border-2 border-transparent" src="src/assets/images/image 7 (1).png" onclick="setImage(4)">
+                        <img class="thumb rounded-lg cursor-pointer border-2 border-transparent" src="src/assets/images/image 8 (1).png" onclick="setImage(5)">
+                    </div>
+
+                    <!-- Bandeau garanties -->
+                    <div class="bg-[#FFF3DB] rounded-xl px-6 py-3 mt-4 flex flex-col sm:flex-row items-center justify-center gap-4 text-sm font-medium text-gray-800">
+                        <div class="flex items-center gap-2 whitespace-nowrap">
+                            <span class="text-xl">❤️</span>
+                            <span><strong>100%</strong> health guarantee for pets</span>
+                        </div>
+                        <div class="flex items-center gap-2 whitespace-nowrap">
+                            <span class="text-xl">🐾</span>
+                            <span><strong>100%</strong> guarantee of pet identification</span>
+                        </div>
+                    </div>
+
+                    <!-- Partage réseaux -->
+                    <div class="flex items-center gap-4 mt-4 text-gray-700">
+                        <!-- Icônes SVG ici -->
+                    </div>
+                </div>
+
+                <!-- INFOS PRODUIT -->
+                <div class="w-full lg:w-1/2 flex flex-col mx-auto lg:mx-0">
+                    <nav class="text-sm text-gray-400">
+                        <ol class="flex flex-wrap items-center gap-2">
+                            <li><a href="#" class="hover:text-blue-900">Home</a></li>
+                            <li class="text-gray-400"><i class="fa-solid fa-chevron-right text-xs"></i></li>
+                            <li><a href="#" class="hover:text-blue-900">Dog</a></li>
+                            <li class="text-gray-400"><i class="fa-solid fa-chevron-right text-xs"></i></li>
+                            <li><a href="#" class="hover:text-blue-900">Large Dog</a></li>
+                            <li class="text-gray-400"><i class="fa-solid fa-chevron-right text-xs"></i></li>
+                            <li><a href="#" class="hover:text-blue-900">Shiba Inu Sepia</a></li>
+                        </ol>
+                    </nav>
+
+                    <h3 class="text-2xl sm:text-3xl font-bold text-gray-900 mt-2 text-center lg:text-left">
+                        Shiba Inu Sepia
+                    </h3>
+                    <p class="text-xl sm:text-2xl font-bold text-blue-900 mt-2 text-center lg:text-left">
+                        34.000.000 VND
+                    </p>
+
+                    <!-- Boutons -->
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 mt-4">
+                        <button class="bg-blue-950 text-white rounded-full px-6 py-3 font-medium">Contact Us</button>
+                        <button class="border border-blue-950 text-blue-950 rounded-full px-6 py-3 font-medium flex items-center gap-2 hover:bg-blue-950 hover:text-white transition">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M21 6H3a2 2 0 0 0-2 2v10l4-4h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2z"/>
+                            </svg>
+                            Chat with Monito
+                        </button>
+                    </div>
+
+                    <!-- Table de détails -->
+                    <div class="mt-5 overflow-x-auto">
+                        <table class="w-full text-sm text-gray-600 mt-4 table-auto">
+                            <tbody class="divide-y">
+                                <tr><td class="py-2 font-medium">SKU</td><td class="py-2">#1000078</td></tr>
+                                <tr><td class="py-2 font-medium">Gender</td><td class="py-2">Female</td></tr>
+                                <tr><td class="py-2 font-medium">Age</td><td class="py-2">2 months</td></tr>
+                                <tr><td class="py-2 font-medium">Size</td><td class="py-2">Small</td></tr>
+                                <tr><td class="py-2 font-medium">Color</td><td class="py-2">Apricot & Tan</td></tr>
+                                <tr><td class="py-2 font-medium">Vaccinated</td><td class="py-2">Yes</td></tr>
+                                <tr><td class="py-2 font-medium">Dewormed</td><td class="py-2">Yes</td></tr>
+                                <tr><td class="py-2 font-medium">Cert</td><td class="py-2">Yes(MKA)</td></tr>
+                                <tr><td class="py-2 font-medium">Microchip</td><td class="py-2">Yes</td></tr>
+                                <tr><td class="py-2 font-medium">Location</td><td class="py-2">Vietnam</td></tr>
+                                <tr><td class="py-2 font-medium">Published Date</td><td class="py-2">12-Oct-2022</td></tr>
+                                <tr><td class="py-2 font-medium align-top">Additional Information</td>
+                                    <td class="py-2">Pure breed shih Tzu,<br>Good body structure,<br>With MKA and cert Microchip,<br>Father from champion lineage</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- our lovely -->
+    <section class="container mx-auto py-4 px-4">
+        <h2 class="text-xl sm:text-2xl md:text-3xl font-semibold text-center md:text-left leading-snug tracking-normal">
+            Our Lovely Customer
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 mt-4 items-center justify-items-center">
+            <div><img src="src/assets/images/Frame 118.png" alt="" class="object-contain"></div>
+            <div><img src="src/assets/images/Frame 119.png" alt="" class="object-contain"></div>
+            <div><img src="src/assets/images/image 22.png" alt="" class="object-contain"></div>
+            <div><img src="src/assets/images/Frame 121.png" alt="" class="object-contain"></div>
+            <div><img src="src/assets/images/Frame 119.png" alt="" class="object-contain"></div>
+        </div>
+    </section>
+    <!-- see more people -->
+    <section class="container mx-auto mt-8 px-4">
+        <div class="mb-4">
+            <p class="text-lg sm:text-xl md:text-2xl font-medium leading-relaxed text-center md:text-left">
+                What's new
+            </p>
+            <h4 class="text-xl sm:text-2xl md:text-3xl text-blue-900 font-semibold text-center md:text-left">
+                See More Puppies
+            </h4>
+        </div>
+
+        <!-- Grid des cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-6">
+            <!-- Card exemple -->
+            <div class="rounded-2xl p-4 bg-white overflow-hidden mx-auto">
+                <img src="src/assets/images/one.png" alt="" class="w-full object-contain rounded-xl">
+                <h4 class="mt-4 font-semibold text-sm text-gray-900">MO231-Pamenarian White</h4>
+                <p class="text-xs text-gray-500">Genre: Male · Age: 2 months</p>
+                <span class="block mt-2 font-bold text-sm">6.900.000 VND</span>
+            </div>
+
+            <div class="rounded-2xl p-4 bg-white overflow-hidden mx-auto">
+                <img src="src/assets/images/two.png" alt="" class="w-full object-contain rounded-xl">
+                <h4 class="mt-4 font-semibold text-sm text-gray-900">MO502-Poodle Tiny Yellow</h4>
+                <p class="text-xs text-gray-500">Genre: Female · Age: 2 months</p>
+                <span class="block mt-2 font-bold text-sm">3.900.000 VND</span>
+            </div>
+
+            <div class="rounded-2xl p-4 bg-white overflow-hidden mx-auto">
+                <img src="src/assets/images/three.png" alt="" class="w-full object-contain rounded-xl">
+                <h4 class="mt-4 font-semibold text-sm text-gray-900">MO102-Poodle Tiny Sepia</h4>
+                <p class="text-xs text-gray-500">Genre: Male · Age: 2 months</p>
+                <span class="block mt-2 font-bold text-sm">4.000.000 VND</span>
+            </div>
+
+            <div class="rounded-2xl p-4 bg-white overflow-hidden mx-auto">
+                <img src="src/assets/images/five.png" alt="" class="w-full object-contain rounded-xl">
+                <h4 class="mt-4 font-semibold text-sm text-gray-900">MO231 - Pomeranian White</h4>
+                <p class="text-xs text-gray-500">Genre: Male · Age: 2 months</p>
+                <span class="block mt-2 font-bold text-sm">8.900.000 VND</span>
+            </div>
+        </div>
+    </section>
+    <!-- footer -->
+    <footer class="bg-[#FCEED5] py-12">
+        <div class="container mx-auto px-4">
+
+            <!-- NEWSLETTER -->
+            <div class="bg-blue-950 rounded-3xl p-5 mb-10">
+                <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                    <!-- Texte -->
+                    <h2 class="text-white text-xl md:text-2xl font-semibold text-center lg:text-left leading-snug">
+                        Register Now So You Don't Miss <br>
+                        Our Programs
+                    </h2>
+                    <!-- Champ email + bouton -->
+                    <div class="flex flex-col sm:flex-row w-full lg:w-auto bg-white rounded-2xl p-2 gap-2">
+                        <input type="email" placeholder="Enter your Email"
+                            class="px-5 py-4 text-sm outline-none rounded-xl flex-1"/>
+                        <button class="bg-blue-900 text-white px-6 py-3 rounded-xl font-medium whitespace-nowrap hover:bg-blue-800 transition">
+                            Subscribe Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FOOTER NAVIGATION & SOCIAL -->
+            <div class="flex flex-col lg:flex-row justify-between items-center gap-6">
+                <!-- Links -->
+                <ul class="flex flex-wrap gap-6 text-gray-700 font-medium justify-center lg:justify-start">
+                    <li><a href="#" class="hover:text-blue-900 transition">Home</a></li>
+                    <li><a href="#" class="hover:text-blue-900 transition">Category</a></li>
+                    <li><a href="#" class="hover:text-blue-900 transition">About</a></li>
+                    <li><a href="#" class="hover:text-blue-900 transition">Contact</a></li>
+                </ul>
+
+                <!-- Social icons -->
+                <div class="flex gap-5 text-gray-700 text-xl justify-center lg:justify-end">
+                    <a href="#" class="hover:text-blue-900 transition"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="hover:text-blue-900 transition"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="hover:text-blue-900 transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover:text-blue-900 transition"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <hr class="my-8 border-gray-300">
+
+            <!-- FOOTER BOTTOM -->
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6 text-sm text-gray-600">
+                <!-- Copyright -->
+                <p>© 2022 Monito. All rights reserved.</p>
+
+                <!-- Logo -->
+                <div>
+                    <img src="src/assets/images/Group.png" alt="Monito Logo" class="h-8">
+                </div>
+
+                <!-- Legal links -->
+                <div class="flex gap-4 flex-wrap justify-center lg:justify-end">
+                    <a href="#" class="hover:text-blue-900 transition">Terms of Service</a>
+                    <a href="#" class="hover:text-blue-900 transition">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+ 
+    <!-- fichier javascript -->
+    <script src="main.js"></script>
+
+
+
+    
+</body>
+</html>
